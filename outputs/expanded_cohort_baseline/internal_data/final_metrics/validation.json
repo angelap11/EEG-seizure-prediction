@@ -1,0 +1,66 @@
+{
+ "18 configurations": {
+  "pass": true,
+  "detail": "18 coverage rows, 18 pooled rows"
+ },
+ "coverage complete for every configuration": {
+  "pass": true,
+  "detail": "18/18 ok"
+ },
+ "18 cases": {
+  "pass": true,
+  "detail": "chb01,chb02,chb03,chb04,chb05,chb06,chb07,chb08,chb09,chb10,chb12,chb13,chb14,chb15,chb18,chb21,chb23,chb24"
+ },
+ "17 subjects": {
+  "pass": true,
+  "detail": "17 subject ids"
+ },
+ "81 folds per configuration": {
+  "pass": true,
+  "detail": "[81]"
+ },
+ "99 eligible seizures (>= 1 PREICTAL epoch at H5)": {
+  "pass": true,
+  "detail": "99"
+ },
+ "eligible seizures in predictions = inventory (every H)": {
+  "pass": true,
+  "detail": "{5: [99], 15: [99], 30: [99]}"
+ },
+ "same test epochs for all models and representations at each H": {
+  "pass": true,
+  "detail": ""
+ },
+ "confusion totals = test epochs": {
+  "pass": true,
+  "detail": ""
+ },
+ "pooled metrics re-derived from confusion counts": {
+  "pass": true,
+  "detail": "max |diff| 0.0e+00"
+ },
+ "case counts sum to pooled counts": {
+  "pass": true,
+  "detail": ""
+ },
+ "independent recomputation = existing audit/patient_metrics.csv": {
+  "pass": true,
+  "detail": "324 case rows; max |diff| 8.9e-16; NaN pattern identical True"
+ },
+ "pooled metrics = existing audit/pooled_metrics.csv": {
+  "pass": true,
+  "detail": "max |diff| 2.2e-16"
+ },
+ "seizure counts = internal_data/seizure_metrics.csv (thesis_report)": {
+  "pass": true,
+  "detail": ""
+ },
+ "paired tests = existing audit/statistical_tests_full.csv": {
+  "pass": true,
+  "detail": "315/315 tests; max |diff| Holm p 9.7e-17"
+ },
+ "time to onset of every PREICTAL test epoch in [0, H)": {
+  "pass": true,
+  "detail": "0 violations, 0 unknown onsets"
+ }
+}

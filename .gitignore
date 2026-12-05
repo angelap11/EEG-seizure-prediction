@@ -1,0 +1,128 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Internal development files
+.claude/
+CLAUDE*
+research_log_archive/
+WORK_PROGRESS.md
+/summary.txt
+/docs/
+
+# Thesis defense materials
+/FINALIZING_THESIS_DEFENSE/
+
+# Internal documentation
+*.md
+!/README.md
+
+# Historical notebooks
+/notebooks/
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Raw EEG recordings
+/data/raw/edf
+/data/raw/edf/
+*.edf
+*.edf.part
+*.seizures
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.swp
+tmp/
+temp/
+
+# Ignore all generated outputs
+/outputs/*
+
+# Essential processing plan
+!/outputs/chbmit_multipatient_v1/
+/outputs/chbmit_multipatient_v1/*
+!/outputs/chbmit_multipatient_v1/processing_plan.csv
+
+# Final spatial representation experiments
+!/outputs/expanded_cohort_baseline/
+/outputs/expanded_cohort_baseline/*
+!/outputs/expanded_cohort_baseline/inclusion_manifest.csv
+
+# Final experimental configuration and metadata
+!/outputs/expanded_cohort_baseline/internal_data/
+/outputs/expanded_cohort_baseline/internal_data/*
+!/outputs/expanded_cohort_baseline/internal_data/experiment_config.json
+!/outputs/expanded_cohort_baseline/internal_data/dataset_summary.csv
+!/outputs/expanded_cohort_baseline/internal_data/seizure_inventory.csv
+!/outputs/expanded_cohort_baseline/internal_data/split_manifest.csv
+!/outputs/expanded_cohort_baseline/internal_data/final_metrics/
+
+# Final figures
+!/outputs/expanded_cohort_baseline/results/
+/outputs/expanded_cohort_baseline/results/*
+!/outputs/expanded_cohort_baseline/results/figures/
+/outputs/expanded_cohort_baseline/results/figures/improvements/*
+!/outputs/expanded_cohort_baseline/results/figures/improvements/e2_fig_*.png
+
+# Final spectral representation experiments
+!/outputs/expanded_cohort_feature_ablation/
+/outputs/expanded_cohort_feature_ablation/*
+!/outputs/expanded_cohort_feature_ablation/internal_data/
+/outputs/expanded_cohort_feature_ablation/internal_data/*
+!/outputs/expanded_cohort_feature_ablation/internal_data/patient_metrics.csv
+!/outputs/expanded_cohort_feature_ablation/internal_data/summary_mean_sd.csv
+!/outputs/expanded_cohort_feature_ablation/internal_data/statistical_tests_TIME_SPEC_ALL.csv
+!/outputs/expanded_cohort_feature_ablation/internal_data/statistical_tests_vs_ALL.csv
+!/outputs/expanded_cohort_feature_ablation/internal_data/interaction_spectral_contribution_CW_vs_AVG.csv
+!/outputs/expanded_cohort_feature_ablation/internal_data/meta.json
+
+# Final model and horizon comparisons
+!/outputs/expanded_cohort_model_horizon_comparison/
+ /outputs/expanded_cohort_model_horizon_comparison/*
+!/outputs/expanded_cohort_model_horizon_comparison/meta.json
+!/outputs/expanded_cohort_model_horizon_comparison/paired_tests.csv
+!/outputs/expanded_cohort_model_horizon_comparison/per_case_auc.csv
+!/outputs/expanded_cohort_model_horizon_comparison/summary_by_model_rep_horizon.csv
+
+# Global exclusions
+*.zip
+*.rar
+*.7z
+*.md
+!/README.md
+.claude/
+CLAUDE*

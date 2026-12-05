@@ -1,0 +1,15 @@
+{
+ "n_rows": 324,
+ "n_matched_audit": 324,
+ "max_abs_diff_roc_auc_vs_audit": 1.1102230246251565e-16,
+ "max_abs_diff_auc_pr_vs_audit": 9.8879238130678e-17,
+ "identical_test_sets_across_models_and_reps": true,
+ "cases": 18,
+ "folds_per_horizon": {
+  "5": 81,
+  "15": 81,
+  "30": 81
+ },
+ "baseline_prediction_files_unchanged": true,
+ "created": "2026-11-15 18:44:57 Central European Standard Time"
+}

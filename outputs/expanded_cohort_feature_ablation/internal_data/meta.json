@@ -1,0 +1,23 @@
+{
+ "created": "2026-11-15 18:06:31 Central European Standard Time",
+ "script": "src/exp_feature_ablation_expanded.py",
+ "run_sec_this_session": 274.8,
+ "n_included_cases": 18,
+ "n_reused_patients": 13,
+ "n_reused_files": 182,
+ "patients_computed_here": [
+  "chb15",
+  "chb18",
+  "chb21",
+  "chb23",
+  "chb24"
+ ],
+ "n_prediction_files": 252,
+ "n_expected_files": 252,
+ "failed_folds": 0,
+ "coverage_ok": true,
+ "n_tests_vs_ALL": 503,
+ "n_significant_vs_ALL_primary": 19,
+ "protected_files_checked": 223,
+ "protected_files_changed": []
+}

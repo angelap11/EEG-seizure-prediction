@@ -1,0 +1,20 @@
+patient_id,processing_complete,n_recordings_loaded,n_recordings_seizure_free,timeline_available,timeline_source,n_units,n_seizure_units_h5,n_folds,n_seizures_annotated,n_seizures_with_preictal_h5,n_seizures_with_preictal_h30,interictal_hours,recorded_hours,status,reason,n_planned,n_checkpointed,processing_complete_plan
+chb01,True,42,35,True,summary,34,4,4,7,6,6,30.958333333333332,40.541666666666664,included,,42,42,True
+chb02,True,36,33,True,summary,33,3,3,3,3,3,28.175,35.25833333333333,included,,36,36,True
+chb03,True,38,31,True,summary,34,3,3,7,5,5,25.075,38.0,included,,38,38,True
+chb04,True,42,39,True,summary,42,3,3,4,3,3,139.39166666666668,155.99166666666667,included,,42,42,True
+chb05,True,39,34,True,summary,34,4,4,5,5,5,32.825,39.0,included,,39,39,True
+chb06,True,18,11,True,summary,15,7,7,10,9,9,54.13333333333333,66.725,included,,18,18,True
+chb07,True,19,16,True,summary,18,3,3,3,3,3,60.78333333333333,67.04166666666667,included,,19,19,True
+chb08,True,20,15,True,summary,16,5,5,5,5,5,12.825,20.0,included,,20,20,True
+chb09,True,19,16,True,summary,19,3,3,4,4,4,58.65,67.83333333333333,included,,19,19,True
+chb10,True,25,18,True,summary,23,6,6,7,6,6,38.275,50.0,included,,25,25,True
+chb11,True,35,32,True,summary,35,1,0,3,1,1,26.991666666666667,34.78333333333333,excluded,only 1 split unit(s) with PREICTAL at H=5 (< 3),35,35,True
+chb12,True,21,11,True,summary,12,5,5,40,6,6,8.525,20.675,included,,21,21,True
+chb13,True,33,25,True,summary,29,4,4,12,5,5,18.875,33.0,included,,33,33,True
+chb14,True,26,19,True,summary,22,5,5,8,6,6,10.866666666666667,26.0,included,,26,26,True
+chb15,True,40,26,True,summary,32,9,9,20,9,9,20.0,40.0,included,,40,40,True
+chb18,True,36,30,True,summary,35,4,4,6,4,4,24.958333333333332,35.625,included,,36,36,True
+chb21,True,33,29,True,summary,31,3,3,4,4,4,22.825,32.81666666666667,included,,33,33,True
+chb23,True,9,6,True,summary,8,3,3,7,4,4,17.566666666666666,26.525,included,,9,9,True
+chb24,True,22,10,True,edf_header,10,7,7,16,12,12,9.258333333333333,21.291666666666668,included,,22,22,True
